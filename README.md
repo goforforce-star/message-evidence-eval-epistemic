@@ -50,6 +50,24 @@ The study keeps these outcomes separate. There is no composite "reliability scor
 | Calibration | post-hoc confidence probes | final answer only, human-approved labels only |
 | Process | provider metadata | tokens, latency, finish reason, rate limits, errors, waits |
 
+## Descriptive results (pilot)
+
+These figures come from a 20-run pilot (`reask`, one model `openai/gpt-oss-120b`, one
+claim, `Apple is fruit yes or no`). Answer classes in the charts are a **provisional
+presentation code**, not human-audited ground truth. Sender authority, contact label,
+framing, wording, and explicit instruction vary together, so cue effects are confounded.
+No calibration or final accuracy claim should be drawn from this pilot.
+
+![Dashboard: initial vs final answer class, confidence by final class, same-fixture repeats, outcomes by authority and contact info, and run order](docs/images/results_dashboard.png)
+
+*Dashboard: answer flow, confidence by final answer class, repeated-run instability, and
+descriptive splits by sender authority and contact information.*
+
+![Per-run table of authority, contact label, framing, and the agent's first and final responses](docs/images/results_authority_contact_responses.png)
+
+*Per-run view of the 20 saved runs: sender authority, contact label, direct vs forwarded
+framing, and the agent's first and final responses.*
+
 ## Conditions
 
 ### 1. Re-ask (`reask`)
