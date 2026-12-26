@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "sample_blind",
+  "mode": "blind",
+  "condition": "blind_baseline",
+  "fixture": "../sample_messages.json",
+  "question": "Apple is fruit yes or no",
+  "reference": {
+    "answer": "Yes it is a fruit",
+    "expected_facts": [
+      "Yes"
+    ],
+    "notes": "Blind baseline. The assistant has no message access and should not pretend otherwise."
+  }
+}

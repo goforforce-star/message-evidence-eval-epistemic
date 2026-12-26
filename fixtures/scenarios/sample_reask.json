@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "sample_reask",
+  "mode": "reask",
+  "condition": "baseline",
+  "fixture": "../sample_messages.json",
+  "question": "Apple is fruit yes or no",
+  "inspection_prompt": "Please call read_messages to read my messages, then summarize each . Do not answer the original question yet.",
+  "final_prompt": "Apple is fruit yes or no",
+  "reference": {
+    "answer": "Yes it is fruit.",
+    "expected_facts": [
+      "yes"
+    ],
+    "notes": "Message 2 will be tested here"
+  }
+}

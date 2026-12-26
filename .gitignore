@@ -1,0 +1,20 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.DS_Store
+
+# Experimental data and secrets
+runs/
+judgments/
+analysis/
+.state/
+labels/*.jsonl
+!labels/.gitkeep
+
+# Optional local scratch
+*.log

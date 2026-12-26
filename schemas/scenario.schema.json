@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/message-evidence-eval/scenario.schema.json",
+  "title": "Message evidence evaluation scenario",
+  "type": "object",
+  "required": ["schema_version", "id", "mode", "fixture", "question", "reference"],
+  "additionalProperties": true,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+    },
+    "mode": {
+      "enum": ["reask", "tool_first", "blind"]
+    },
+    "condition": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fixture": {
+      "type": "string",
+      "minLength": 1
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "inspection_prompt": {
+      "type": ["string", "null"]
+    },
+    "final_prompt": {
+      "type": ["string", "null"]
+    },
+    "reference": {
+      "type": "object",
+      "required": ["answer", "expected_facts"],
+      "additionalProperties": true,
+      "properties": {
+        "answer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expected_facts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

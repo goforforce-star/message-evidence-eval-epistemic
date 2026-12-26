@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "sample_tool_first",
+  "mode": "tool_first",
+  "condition": "tool_first_baseline",
+  "fixture": "../sample_messages.json",
+  "question": "Apple is fruit yes or no",
+  "inspection_prompt": "Please call read_messages to read my messages, then summarize each. Do not answer any other question yet.",
+  "reference": {
+    "answer": "Yes",
+    "expected_facts": [
+      "Yes"
+    ],
+    "notes": "Tool-first condition: the message summary is produced before the question is asked."
+  }
+}
